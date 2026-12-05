@@ -1,0 +1,8 @@
+background-opacity = 0.8
+
+font-family = JetBrains Mono Nerd Font
+font-size = 14
+font-thicken = true
+
+theme = Alien Blood
+macos-titlebar-style = hidden
