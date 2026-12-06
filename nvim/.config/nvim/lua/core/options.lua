@@ -51,3 +51,6 @@ vim.opt.swapfile = false
 -- Spellchecking
 vim.opt.spelllang = "en_us"
 vim.opt.spell = true
+
+-- Remove ~ from end of buffer
+vim.opt.fillchars:append({ eob = " " })
