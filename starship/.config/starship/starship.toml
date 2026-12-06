@@ -13,6 +13,7 @@ $git_branch\
 $git_commit\
 $git_status\
 $python\
+$nix_shell\
 $status\
 $jobs\
 $aws\
@@ -86,6 +87,15 @@ format = "[$profile ($region)](peach)"
 disabled = false
 format = "[$virtualenv](green) "
 version_format = ""
+
+[nix_shell]
+disabled = false
+heuristic = true
+format = "[$symbol$state( \\($name\\))](blue) "
+symbol = "❄ "
+impure_msg = "impure"
+pure_msg = "pure"
+unknown_msg = "nix"
 
 [nodejs]
 disabled = true
