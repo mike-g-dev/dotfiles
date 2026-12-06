@@ -4,10 +4,10 @@ command_timeout = 500
 "$schema" = "https://starship.rs/config-schema.json"
 
 follow_symlinks = false
-palette = "kanagawa"
+palette = "vague"
 
 format = """
-[\\[](bold overlay2)$hostname@$username[\\]](bold overlay2)\
+(bold overlay2)$username@$hostname(bold overlay2)\
 $directory\
 $git_branch\
 $git_commit\
@@ -109,3 +109,13 @@ mauve = "#957FB8"
 peach = "#FF9E3B"
 red = "#C34043"
 yellow = "#E6C384"
+
+[palettes.vague]
+overlay2 = "#878787"
+blue = "#6e94b2"
+green = "#7fa563"
+pink = "#c48282"
+mauve = "#bb9dbd"
+peach = "#e0a363"
+red = "#d8647e"
+yellow = "#f3be7c"
