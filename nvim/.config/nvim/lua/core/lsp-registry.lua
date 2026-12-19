@@ -4,7 +4,9 @@
 -- its binary is already on $PATH (e.g. a Nix dev shell via direnv). If and only
 -- if the binary is missing when its filetype is opened do we fall back to
 -- installing it via Mason, then enable it. Nothing outside this file defines
--- which servers this config manages.
+-- which servers this config manages, with one exception: `alive_lsp` (Common
+-- Lisp) lives inside the SBCL image owned by core.lisp-image, which starts the
+-- client itself once that image is listening.
 
 local M = {}
 

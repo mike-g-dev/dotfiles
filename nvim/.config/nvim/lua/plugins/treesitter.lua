@@ -33,12 +33,20 @@ return {
         "toml",
         "sql",
         "cue",
+        "commonlisp",
       }
 
       require("nvim-treesitter").install(parsers)
 
+      -- Parser names are not always filetypes (commonlisp -> lisp, bash -> sh,
+      -- vimdoc -> help), so match every filetype registered for each parser.
+      local filetypes = {}
+      for _, lang in ipairs(parsers) do
+        vim.list_extend(filetypes, vim.treesitter.language.get_filetypes(lang))
+      end
+
       vim.api.nvim_create_autocmd("FileType", {
-        pattern = parsers,
+        pattern = filetypes,
         callback = function()
           vim.treesitter.start()
         end,
