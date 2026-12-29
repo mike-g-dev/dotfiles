@@ -48,9 +48,15 @@ vim.opt.smartindent = true
 -- No swapfiles
 vim.opt.swapfile = false
 
--- Spellchecking
+-- Spellchecking: prose filetypes only
 vim.opt.spelllang = "en_us"
-vim.opt.spell = true
+vim.api.nvim_create_autocmd("FileType", {
+  group = vim.api.nvim_create_augroup("UserProseSpell", { clear = true }),
+  pattern = { "markdown", "gitcommit", "org", "text" },
+  callback = function()
+    vim.opt_local.spell = true
+  end,
+})
 
 -- Remove ~ from end of buffer
 vim.opt.fillchars:append({ eob = " " })
