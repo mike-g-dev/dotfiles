@@ -1,8 +1,6 @@
 return {
   "nvim-lualine/lualine.nvim",
   config = function()
-    local colorscheme = vim.g.colors_name
-
     local NIX_GLYPH = "󱄅"
 
     local function render_lsp_source()
@@ -23,7 +21,7 @@ return {
     require("lualine").setup({
       options = {
         icons_enabled = true,
-        theme = colorscheme,
+        theme = "auto",
         component_separators = "|",
         section_separators = "",
       },

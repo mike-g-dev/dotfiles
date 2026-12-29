@@ -36,7 +36,16 @@ return {
         "commonlisp",
       }
 
-      require("nvim-treesitter").install(parsers)
+      local ts = require("nvim-treesitter")
+      ts.install(parsers)
+
+      local wanted = require("nvim-treesitter.config").norm_languages(parsers)
+      local orphans = vim.tbl_filter(function(lang)
+        return not vim.list_contains(wanted, lang)
+      end, ts.get_installed())
+      if #orphans > 0 then
+        ts.uninstall(orphans, { summary = true })
+      end
 
       -- Parser names are not always filetypes (commonlisp -> lisp, bash -> sh,
       -- vimdoc -> help), so match every filetype registered for each parser.
