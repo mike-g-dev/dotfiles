@@ -7,12 +7,6 @@
 [submodule "tmux/.config/tmux/plugins/tmux-resurrect"]
 	path = tmux/.config/tmux/plugins/tmux-resurrect
 	url = https://github.com/tmux-plugins/tmux-resurrect.git
-[submodule "tmux/.config/tmux/plugins/tmux-themepack"]
-	path = tmux/.config/tmux/plugins/tmux-themepack
-	url = https://github.com/jimeh/tmux-themepack.git
 [submodule "tmux/.config/tmux/plugins/tpm"]
 	path = tmux/.config/tmux/plugins/tpm
 	url = https://github.com/tmux-plugins/tpm.git
-[submodule "tmux/.config/tmux/plugins/vim-tmux-navigator"]
-	path = tmux/.config/tmux/plugins/vim-tmux-navigator
-	url = https://github.com/christoomey/vim-tmux-navigator.git
