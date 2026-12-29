@@ -6,3 +6,12 @@ font-thicken = true
 
 theme = Vague
 macos-titlebar-style = hidden
+
+# Blinking block everywhere. Shells don't override the shape: fish draws its own
+# vi-mode cursor, and Ghostty's cursor integration (bar at prompts) is disabled.
+cursor-style = block
+cursor-style-blink = true
+shell-integration-features = no-cursor
+
+# zsh stays the login shell (reads ~/.zprofile), then hands off to fish as a non-login shell
+command = /bin/zsh -l -c "exec /opt/homebrew/bin/fish"
