@@ -18,6 +18,8 @@ and source ~/.config/fish/local.fish
 status is-interactive; or return
 
 set -g fish_greeting
+# Syntax colors from themes/Vague.theme, set as globals so they shadow fish_variables
+fish_config theme choose Vague
 
 # vi mode; fish draws the cursor itself (fish_vi_cursor): blinking block in
 # insert, normal and visual mode; underscore while replacing one character

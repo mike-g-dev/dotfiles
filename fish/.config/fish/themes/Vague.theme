@@ -1,0 +1,47 @@
+# name: Vague
+# preferred_background: 141415
+# url: https://github.com/vague2k/vague.nvim
+#
+# Colors follow vague.nvim's defaults (lua/vague/config/internal.lua) and the groups
+# it uses for fish code in nvim, with the nvim config's italic = false.
+# Comments must stay on their own lines: fish_config tokenizes each line as `set` arguments.
+
+fish_color_normal cdcdcd
+# command names: @function.call
+fish_color_command bb9dbd
+# if, for, function, and, or, not: Keyword
+fish_color_keyword 6e94b2
+# plain arguments: @variable / Normal
+fish_color_param cdcdcd
+# -flags: @variable.parameter
+fish_color_option bb9dbd
+# String
+fish_color_quote e8b589
+# @string.escape links to SpecialChar
+fish_color_escape 6e94b2
+# $var, *, ~, redirections, | ; &: Operator
+fish_color_operator 90a0b5
+fish_color_redirection 90a0b5
+fish_color_end 90a0b5
+# Comment, NonText
+fish_color_comment 606079
+fish_color_autosuggestion 606079
+fish_color_error d8647e
+fish_color_valid_path --underline
+# Visual, Search
+fish_color_selection --background=333738
+fish_color_search_match cdcdcd --background=405065
+fish_color_cancel -r
+
+# Only drawn by fish's own prompts; starship ignores these
+fish_color_cwd 7e98e8
+fish_color_user 7fa563
+fish_color_host cdcdcd
+fish_color_host_remote f3be7c
+
+# Completion pager: matched prefix like CmpItemAbbrMatch, selected row like CursorLine
+fish_pager_color_progress 606079
+fish_pager_color_prefix f3be7c --bold
+fish_pager_color_completion cdcdcd
+fish_pager_color_description 606079
+fish_pager_color_selected_background --background=252530
