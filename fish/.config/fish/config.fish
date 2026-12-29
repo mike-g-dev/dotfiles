@@ -32,12 +32,14 @@ starship init fish | source
 zoxide init fish | source
 fzf --fish | source
 
-alias vi nvim
-alias ls 'eza -laF --group-directories-first'
-alias gsw 'git branch -la | fzf --height 20% --border | xargs -I {} git switch {}'
-alias gsvi 'vi (git status --porcelain | cut -c 4- | fzf --height 20% --border)'
-alias gfp 'git push -u origin (git branch --show-current)'
-alias reload 'exec fish'
+# Abbreviations expand in place, so history keeps the real command. They only apply to
+# typed command lines: functions and scripts call nvim/eza directly.
+abbr -a vi nvim
+abbr -a ls eza -laF --group-directories-first
+abbr -a gsw 'git branch -la | fzf --height 20% --border | xargs -I {} git switch {}'
+abbr -a gsvi 'nvim (git status --porcelain | cut -c 4- | fzf --height 20% --border)'
+abbr -a gfp 'git push -u origin (git branch --show-current)'
+abbr -a reload exec fish
 
 # Ghostty shell integration in shells Ghostty doesn't spawn itself (tmux panes):
 # titles, cwd reporting, prompt marks. It leaves the cursor to fish_vi_cursor.
